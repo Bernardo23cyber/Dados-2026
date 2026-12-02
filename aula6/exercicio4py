@@ -1,0 +1,6 @@
+texto=input("Digite a palavra!")
+texto_invertido=""
+
+for i in texto:
+    texto_invertido= i + texto_invertido
+    print(texto_invertido)
