@@ -4,7 +4,7 @@ print(nums)
 
 cores = ["Verde","Azul","Amarelo","Preto","Branco"]
 cores2 = ["Rosa","Marrom","Cinza","Laranja"]
-cores3 = cores
+cores3 = cores2
 
 print(id(cores))
 print(id(cores2))
